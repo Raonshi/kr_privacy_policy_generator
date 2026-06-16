@@ -1,0 +1,1 @@
+# kr_privacy_policy_generator
