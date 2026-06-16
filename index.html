@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 개인정보 처리방침 자동 생성기</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- WELCOME OVERLAY -->
+    <div class="welcome-overlay" id="welcomeOverlay">
+        <div class="welcome-card">
+            <div class="welcome-logo">🛡️</div>
+            <h1 class="welcome-title">2026 개인정보 처리방침 생성기</h1>
+            <p class="welcome-desc">
+                대한민국 개인정보보호위원회의 <strong>2026년 4월 최신 개정 지침</strong>에 맞춘 개인정보 처리방침을 마법사 형식의 설문으로 신속하고 정확하게 만들어 드립니다.
+            </p>
+            <div class="welcome-features">
+                <div class="welcome-feature-item">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M12.736 3.97a.733.733 0 0 1 1.047 0c.286.289.29.756.01 1.05L7.88 12.01a.733.733 0 0 1-1.065.02L3.217 8.384a.757.757 0 0 1 0-1.06.733.733 0 0 1 1.047 0l3.052 3.093 5.4-6.425a.247.247 0 0 1 .02-.022Z"/></svg>
+                    <span><strong>드롭다운 체크리스트</strong> 지원 (수집 항목 입력 단순화)</span>
+                </div>
+                <div class="welcome-feature-item">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M12.736 3.97a.733.733 0 0 1 1.047 0c.286.289.29.756.01 1.05L7.88 12.01a.733.733 0 0 1-1.065.02L3.217 8.384a.757.757 0 0 1 0-1.06.733.733 0 0 1 1.047 0l3.052 3.093 5.4-6.425a.247.247 0 0 1 .02-.022Z"/></svg>
+                    <span><strong>조건부 유형화</strong> 지원 (동적으로 변하는 위탁/제3자 제공 대응)</span>
+                </div>
+                <div class="welcome-feature-item">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M12.736 3.97a.733.733 0 0 1 1.047 0c.286.289.29.756.01 1.05L7.88 12.01a.733.733 0 0 1-1.065.02L3.217 8.384a.757.757 0 0 1 0-1.06.733.733 0 0 1 1.047 0l3.052 3.093 5.4-6.425a.247.247 0 0 1 .02-.022Z"/></svg>
+                    <span><strong>생성형 AI 서비스 부록</strong> 신설 및 독립형 HTML 파일 내보내기</span>
+                </div>
+            </div>
+            <button class="btn btn-primary" style="width: 100%; justify-content: center; font-size: 1.1rem; padding: 0.9rem;" id="btnStart">
+                작성 시작하기
+            </button>
+        </div>
+    </div>
+
+    <!-- MAIN HEADER -->
+    <header>
+        <div class="logo-container">
+            <div class="logo-icon">🛡️</div>
+            <span class="logo-text">Privacy Policy Generator</span>
+            <span class="tag-version">2026 지침 준수</span>
+        </div>
+        <div class="header-actions">
+            <button class="theme-toggle" id="themeToggle" title="테마 변경">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.364l-.707-.707M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN APP CONTAINER -->
+    <main>
+        
+        <!-- LEFT: WIZARD FORM -->
+        <section class="wizard-section">
+            <!-- STEPPER PROGRESS BAR -->
+            <div class="stepper-progress" id="stepper">
+                <div class="step-indicator active" data-step="1">
+                    <div class="step-dot">1</div>
+                    <div class="step-label">기본 정보</div>
+                </div>
+                <div class="step-indicator" data-step="2">
+                    <div class="step-dot">2</div>
+                    <div class="step-label">수집·이용</div>
+                </div>
+                <div class="step-indicator" data-step="3">
+                    <div class="step-dot">3</div>
+                    <div class="step-label">아동 정보</div>
+                </div>
+                <div class="step-indicator" data-step="4">
+                    <div class="step-dot">4</div>
+                    <div class="step-label">제3자 제공</div>
+                </div>
+                <div class="step-indicator" data-step="5">
+                    <div class="step-dot">5</div>
+                    <div class="step-label">위탁 처리</div>
+                </div>
+                <div class="step-indicator" data-step="6">
+                    <div class="step-dot">6</div>
+                    <div class="step-label">국외 이전</div>
+                </div>
+                <div class="step-indicator" data-step="7">
+                    <div class="step-dot">7</div>
+                    <div class="step-label">자동 수집</div>
+                </div>
+                <div class="step-indicator" data-step="8">
+                    <div class="step-dot">8</div>
+                    <div class="step-label">생성형 AI</div>
+                </div>
+                <div class="step-indicator" data-step="9">
+                    <div class="step-dot">9</div>
+                    <div class="step-label">보호 책임</div>
+                </div>
+                <div class="step-indicator" data-step="10">
+                    <div class="step-dot">10</div>
+                    <div class="step-label">보안·개정</div>
+                </div>
+            </div>
+
+            <!-- WIZARD CARD (SCROLLS INTERNALLY) -->
+            <div class="wizard-card">
+                
+                <!-- NAVIGATION BUTTONS (MOVED TO TOP) -->
+                <div class="wizard-footer">
+                    <button class="btn btn-secondary" id="btnPrev" style="visibility: hidden;">
+                        ◀ 이전 단계
+                    </button>
+                    <button class="btn btn-primary" id="btnNext">
+                        다음 단계 ▶
+                    </button>
+                </div>
+                
+                <!-- STEP 1: 기본 정보 -->
+                <div class="step-content active" id="step1">
+                    <div class="step-title-area">
+                        <h2 class="step-title">1. 서비스 기본 정보 입력</h2>
+                        <p class="step-description">개인정보 처리방침을 작성할 기업 및 서비스의 기초 정보를 기재합니다.</p>
+                    </div>
+                    
+                    <div class="form-group horizontal">
+                        <div>
+                            <label for="businessType">사업자 / 운영자 유형</label>
+                            <select id="businessType">
+                                <option value="individual">개인 개발자 / 개인 사업자 (법인 없음)</option>
+                                <option value="corporation">법인 사업자</option>
+                                <option value="group">기타 단체 / 기관</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="companyName" id="lblCompanyName">개인정보처리자명 (이름 또는 상호)</label>
+                            <input type="text" id="companyName" placeholder="예: 홍길동 또는 (주)안티그래비티" value="">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group horizontal">
+                        <div>
+                            <label for="serviceName">서비스 / 브랜드명</label>
+                            <input type="text" id="serviceName" placeholder="예: 시큐어게이트" value="">
+                        </div>
+                        <div>
+                            <label for="serviceUrl">서비스 웹사이트 URL</label>
+                            <input type="url" id="serviceUrl" placeholder="https://example.com" value="">
+                        </div>
+                    </div>
+
+                    <div class="form-group horizontal">
+                        <div>
+                            <label for="effectiveDate">방침 시행일자</label>
+                            <input type="date" id="effectiveDate" value="2026-06-16">
+                        </div>
+                        <div>
+                            <label for="isFirstRevision">작성 구분</label>
+                            <select id="isFirstRevision">
+                                <option value="true">최초 제정 및 수립</option>
+                                <option value="false">개정 (기존 방침 수정)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STEP 2: 수집 및 이용 목적 (REVISED WITH CHECKBOX DROPDOWN) -->
+                <div class="step-content" id="step2">
+                    <div class="step-title-area">
+                        <h2 class="step-title">2. 개인정보 수집 및 이용 현황</h2>
+                        <p class="step-description">처리하는 개인정보의 목적, 항목, 보유기간을 설정합니다. 항목은 체크박스 드롭다운으로 쉽게 입력할 수 있습니다.</p>
+                    </div>
+
+                    <div id="collectionRepeater" class="repeater-container">
+                        <!-- Items will be generated dynamically by JS -->
+                    </div>
+                    <button class="btn btn-add" id="btnAddCollection">
+                        ➕ 수집 목적 추가
+                    </button>
+                </div>
+
+                <!-- STEP 3: 14세 미만 아동 정보 -->
+                <div class="step-content" id="step3">
+                    <div class="step-title-area">
+                        <h2 class="step-title">3. 아동의 개인정보 처리에 관한 사항</h2>
+                        <p class="step-description">만 14세 미만 아동의 개인정보를 수집하는지 여부와 관련 절차를 기재합니다.</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="toggle-control">
+                            <input type="checkbox" class="toggle-input" id="collectsChildInfo">
+                            <div class="toggle-switch"></div>
+                            <span class="toggle-label">만 14세 미만 아동의 개인정보를 수집 및 처리합니까?</span>
+                        </label>
+                    </div>
+
+                    <div id="childInfoBlock" style="display: none; animation: slideDown 0.2s forwards;">
+                        <div class="form-group">
+                            <label for="childConsentMethod">법정대리인 동의 확인 방법</label>
+                            <textarea id="childConsentMethod" placeholder="예: 만 14세 미만 아동의 회원가입은 법정대리인의 동의 절차를 거치며, 본인인증 또는 서명 확인 등을 통해 동의를 받고 있습니다."></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STEP 4: 제3자 제공 -->
+                <div class="step-content" id="step4">
+                    <div class="step-title-area">
+                        <h2 class="step-title">4. 개인정보의 제3자 제공</h2>
+                        <p class="step-description">정보주체의 개인정보를 외부 제3자에게 제공(공유 등)하는지 정의합니다.</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="toggle-control">
+                            <input type="checkbox" class="toggle-input" id="hasThirdParty">
+                            <div class="toggle-switch"></div>
+                            <span class="toggle-label">개인정보를 제3자에게 제공합니까?</span>
+                        </label>
+                    </div>
+
+                    <div id="thirdPartyBlock" style="display: none; animation: slideDown 0.2s forwards;">
+                        <div class="info-box">
+                            <div class="info-box-title">⚖️ 2026 개정 적용 - 조건부 유형화</div>
+                            <div class="info-box-desc">제3자 제공을 받는 제3자가 매우 많거나 동적으로 변하는 경우(예: 배달 기사, 오픈마켓 입점 판매자 등), 개별 명칭 대신 <strong>유형</strong>을 적고 정보주체가 실제 제공 대상을 확인할 수 있는 <strong>경로(예: 마이페이지 > 주문내역 등)</strong>를 안내할 수 있습니다.</div>
+                        </div>
+
+                        <div id="thirdPartyRepeater" class="repeater-container">
+                            <!-- Items will be generated dynamically -->
+                        </div>
+                        <button class="btn btn-add" id="btnAddThirdParty">
+                            ➕ 제3자 제공 정보 추가
+                        </button>
+                    </div>
+                </div>
+
+                <!-- STEP 5: 위탁 처리 -->
+                <div class="step-content" id="step5">
+                    <div class="step-title-area">
+                        <h2 class="step-title">5. 개인정보 처리 위탁</h2>
+                        <p class="step-description">상담, 서버 호스팅, 결제 처리 등 외부업체에 개인정보 처리를 위탁하는지 정의합니다.</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="toggle-control">
+                            <input type="checkbox" class="toggle-input" id="hasConsignment">
+                            <div class="toggle-switch"></div>
+                            <span class="toggle-label">개인정보 처리를 외부 업체에 위탁합니까?</span>
+                        </label>
+                    </div>
+
+                    <div id="consignmentBlock" style="display: none; animation: slideDown 0.2s forwards;">
+                        <div class="info-box">
+                            <div class="info-box-title">⚖️ 2026 개정 적용 - 위탁 조건부 유형화</div>
+                            <div class="info-box-desc">가입 대리점 등 수탁자가 유동적인 경우, 명칭을 유형화하고 실제 수탁자를 조회할 수 있는 내부 확인 경로(예: MY > 나의 가입정보)를 설정할 수 있습니다.</div>
+                        </div>
+
+                        <div id="consignmentRepeater" class="repeater-container">
+                            <!-- Items will be generated dynamically -->
+                        </div>
+                        <button class="btn btn-add" id="btnAddConsignment">
+                            ➕ 위탁 수탁처 추가
+                        </button>
+                    </div>
+                </div>
+
+                <!-- STEP 6: 국외 이전 및 수집 -->
+                <div class="step-content" id="step6">
+                    <div class="step-title-area">
+                        <h2 class="step-title">6. 개인정보의 국외 수집 및 이전</h2>
+                        <p class="step-description">클라우드 서버(AWS 등)가 해외에 있거나, 해외 지사/제3자에게 제공하는 경우 기술해야 합니다.</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="toggle-control">
+                            <input type="checkbox" class="toggle-input" id="hasOverseasTransfer">
+                            <div class="toggle-switch"></div>
+                            <span class="toggle-label">개인정보를 국외에 저장(AWS 해외 리전 등)하거나 이전합니까?</span>
+                        </label>
+                    </div>
+
+                    <div id="overseasBlock" style="display: none; animation: slideDown 0.2s forwards;">
+                        <div id="overseasRepeater" class="repeater-container">
+                            <!-- Items will be generated dynamically -->
+                        </div>
+                        <button class="btn btn-add" id="btnAddOverseas">
+                            ➕ 국외 이전 정보 추가
+                        </button>
+                    </div>
+                </div>
+
+                <!-- STEP 7: 자동 수집 장치 -->
+                <div class="step-content" id="step7">
+                    <div class="step-title-area">
+                        <h2 class="step-title">7. 개인정보 자동 수집 장치의 설치·운영 및 거부</h2>
+                        <p class="step-description">쿠키(Cookie), 웹로그 등 이용자 접속 정보를 자동 수집하고 활용하는지 기재합니다.</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="toggle-control">
+                            <input type="checkbox" class="toggle-input" id="usesCookies" checked>
+                            <div class="toggle-switch"></div>
+                            <span class="toggle-label">쿠키(Cookie) 등 자동 수집 장치를 사용합니까?</span>
+                        </label>
+                    </div>
+
+                    <div id="cookiesBlock" style="animation: slideDown 0.2s forwards;">
+                        <div class="form-group">
+                            <label for="cookiePurpose">쿠키의 설치 및 운영 목적</label>
+                            <input type="text" id="cookiePurpose" value="회원 로그인 유지, 타겟 마케팅 및 맞춤 서비스 제공">
+                        </div>
+                        <div class="form-group">
+                            <label class="toggle-control">
+                                <input type="checkbox" class="toggle-input" id="allowsBehavioralAd">
+                                <div class="toggle-switch"></div>
+                                <span class="toggle-label">제3자 맞춤형 광고용 행태정보 수집을 허용합니까?</span>
+                            </label>
+                        </div>
+                        <div id="behavioralAdBlock" style="display: none; animation: slideDown 0.2s forwards;">
+                            <div class="form-group">
+                                <label for="behavioralAdProvider">행태정보 수집 제3자 및 수집 항목</label>
+                                <textarea id="behavioralAdProvider" placeholder="예: 구글(Google), 페이스북(Facebook) - 웹사이트 방문이력 및 검색이력 등"></textarea>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STEP 8: 생성형 AI 부록 -->
+                <div class="step-content" id="step8">
+                    <div class="step-title-area">
+                        <h2 class="step-title">8. 생성형 인공지능(AI) 서비스 특화 부록</h2>
+                        <p class="step-description">2026년 신설된 부록 지침에 맞춰 생성형 AI 모델과 관련된 개인정보 처리 사항을 명확히 정의합니다.</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="toggle-control">
+                            <input type="checkbox" class="toggle-input" id="usesGenerativeAI">
+                            <div class="toggle-switch"></div>
+                            <span class="toggle-label">생성형 AI 기술을 활용하여 대화형 챗봇 또는 콘텐츠 생성 서비스를 제공합니까?</span>
+                        </label>
+                    </div>
+
+                    <div id="generativeAiBlock" style="display: none; animation: slideDown 0.2s forwards;">
+                        <div class="info-box">
+                            <div class="info-box-title">🤖 생성형 AI 지침 필수 기재 항목</div>
+                            <div class="info-box-desc">사용자 프롬프트 및 인공지능 모델 학습 활용 여부를 기재하고, 사용자가 학습에 활용되지 않도록 거부(Opt-out)할 수 있는 절차를 명확히 제시해야 합니다.</div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="aiIntendedUse">AI 서비스의 의도된 용례 (Intended Use)</label>
+                            <input type="text" id="aiIntendedUse" placeholder="예: 이용자 질의에 대한 자연어 기반 답변 및 문서 요약 자동화" value="">
+                        </div>
+
+                        <div class="form-group horizontal">
+                            <div>
+                                <label for="aiCollectPrompt">프롬프트/생성결과물 수집 여부</label>
+                                <select id="aiCollectPrompt">
+                                    <option value="true">수집함 (대화 이력 저장 및 모니터링)</option>
+                                    <option value="false">수집하지 않음 (생성 후 즉시 파기)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="aiTrainModel">AI 모델 학습 데이터로 활용 여부</label>
+                                <select id="aiTrainModel">
+                                    <option value="false">학습에 활용하지 않음 (권장)</option>
+                                    <option value="true">모델 고도화 학습 데이터로 활용함</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="aiOptOutMethod">AI 학습 거부권(Opt-out) 방법 및 절차</label>
+                            <textarea id="aiOptOutMethod" placeholder="예: 설정 > 개인정보 관리 메뉴에서 'AI 학습 활용 거부' 토글을 끄거나, 고객센터를 통해 프롬프트 대화 이력 삭제 및 학습 제외를 요청할 수 있습니다."></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STEP 9: 보호 책임자 및 침해 구제 -->
+                <div class="step-content" id="step9">
+                    <div class="step-title-area">
+                        <h2 class="step-title">9. 개인정보 보호책임자 및 고충 처리</h2>
+                        <p class="step-description">사용자의 질문이나 민원을 담당할 보호책임자 및 권익침해 신고 기관을 안내합니다.</p>
+                    </div>
+
+                    <div class="form-group horizontal">
+                        <div>
+                            <label for="officerName">개인정보 보호책임자 성명</label>
+                            <input type="text" id="officerName" placeholder="예: 홍길동" value="">
+                        </div>
+                        <div>
+                            <label for="officerDept">담당 부서</label>
+                            <input type="text" id="officerDept" placeholder="예: 보안운영팀" value="">
+                        </div>
+                    </div>
+
+                    <div class="form-group horizontal">
+                        <div>
+                            <label for="officerEmail">이메일 연락처</label>
+                            <input type="text" id="officerEmail" placeholder="privacy@example.com" value="">
+                        </div>
+                        <div>
+                            <label for="officerPhone">전화번호 연락처</label>
+                            <input type="text" id="officerPhone" placeholder="02-1234-5678" value="">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STEP 10: 보안 및 개정 관리 -->
+                <div class="step-content" id="step10">
+                    <div class="step-title-area">
+                        <h2 class="step-title">10. 안전성 확보조치 및 개정 이력</h2>
+                        <p class="step-description">개인정보를 안전하게 보호하기 위한 대책과 방침 개정 관리 방법을 입력합니다.</p>
+                    </div>
+
+                    <div class="form-group">
+                        <label>안전성 확보조치 (복수 선택)</label>
+                        <div class="checkbox-grid">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="secAdmin" checked> 관리적 조치 (내부관리계획 수립, 임직원 교육 등)
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="secTech" checked> 기술적 조치 (비밀번호 암호화, 고유식별정보 암호화, 백신 설치)
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="secPhys" checked> 물리적 조치 (통제구역 지정, 시건장치 설치)
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="revisionHistory">이전 방침 개정 이력 (개정된 경우 필수 기재)</label>
+                        <textarea id="revisionHistory" placeholder="예: &#10;- 2025.03.12 ~ 2026.06.15 적용 방침 (보기)&#10;- 2024.04.10 ~ 2025.03.11 적용 방침 (보기)"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="changeNotifyMethod">중요 변경사항 공지 방식 (2026 개정 권장)</label>
+                        <select id="changeNotifyMethod">
+                            <option value="both">개정 즉시 변경사항 요약 및 신구 대조표(대조표)로 별도 공지</option>
+                            <option value="summary">공지사항을 통해 변경 사항 요약 공지</option>
+                            <option value="minor_4weeks">수시 경미한 사항(수탁사 변경 등)은 4주 단위로 모아서 취합 공지</option>
+                        </select>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- RIGHT: LIVE PREVIEW -->
+        <section class="preview-section">
+            <div class="preview-header">
+                <div class="preview-title">
+                    <span>📄 개인정보 처리방침 미리보기</span>
+                    <span class="preview-badge" id="previewBadge">실시간</span>
+                </div>
+                
+                <div class="preview-tabs">
+                    <button class="tab-btn active" data-tab="html">HTML</button>
+                    <button class="tab-btn" data-tab="txt">TXT</button>
+                    <button class="tab-btn" data-tab="markdown">Markdown</button>
+                </div>
+            </div>
+
+            <!-- PREVIEW CARD -->
+            <div class="preview-outer-card">
+                <div class="preview-toolbar">
+                    <span style="font-size: 0.8rem; color: var(--text-secondary);" id="previewFilename">개인정보처리방침_20260616.txt</span>
+                    <div class="preview-toolbar-actions">
+                        <button class="btn-tool" id="btnCopy">
+                            📋 복사하기
+                        </button>
+                        <button class="btn-tool highlight" id="btnDownload">
+                            📥 다운로드
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- PREVIEW CONTAINER BODY (SHOWS HTML RENDERING) -->
+                <div class="preview-body" id="previewBody">
+                    <!-- HTML text gets rendered here -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Toast Alert -->
+    <div class="toast-msg" id="toast">복사되었습니다!</div>
+
+    <script src="app.js"></script>
+</body>
+</html>
